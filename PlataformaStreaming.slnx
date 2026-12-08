@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClienteStreaming/ClienteStreaming.csproj" Id="ded1f17b-385e-4e4e-a7ad-a8ecd2e633ff" />
+  <Project Path="ServidorWebStreaming/ServidorWebStreaming.csproj" Id="b0ac5afa-3fc1-4beb-8e43-d035910b1edb" />
+</Solution>
